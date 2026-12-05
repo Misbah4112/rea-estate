@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Harbourline Estates | Homes in Karachi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee;--surface:#ffffff;--ink:#12283a;--muted:#5d6b78;--line:#e3ddd2;
+  --navy:#12283a;--navy2:#1c3d57;--brass:#b8893b;--brass-ink:#8a6420;--on-navy:#f6f3ee;
+  --shadow:0 10px 30px rgba(18,40,58,.10);
+  color-scheme:light;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0d1a26;--surface:#142636;--ink:#eee9df;--muted:#9fb0bf;--line:#243a4d;--navy:#0a1520;--navy2:#1c3d57;--brass:#d2a24f;--brass-ink:#d2a24f;--shadow:0 10px 30px rgba(0,0,0,.35);color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0d1a26;--surface:#142636;--ink:#eee9df;--muted:#9fb0bf;--line:#243a4d;--navy:#0a1520;--navy2:#1c3d57;--brass:#d2a24f;--brass-ink:#d2a24f;--shadow:0 10px 30px rgba(0,0,0,.35);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;line-height:1.6}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--navy);color:var(--on-navy)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:'Fraunces',serif;font-size:1.35rem;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;border-radius:8px;background:var(--brass);display:grid;place-items:center}
+.nav nav{display:flex;gap:26px;font-size:.95rem}
+.nav nav a{opacity:.85}.nav nav a:hover{opacity:1;color:var(--brass)}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;padding:12px 22px;border-radius:10px;background:var(--brass);color:#1a1405;transition:transform .15s,filter .15s}
+.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn.ghost{background:transparent;border:1.5px solid rgba(246,243,238,.5);color:var(--on-navy)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.hero{background:linear-gradient(115deg,var(--navy) 0%,var(--navy2) 100%);color:var(--on-navy);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:96px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.7rem);max-width:15ch}
+.hero p{max-width:46ch;color:#cdd8e2;font-size:1.08rem;margin:18px 0 28px}
+.hero-art{display:none}.hero-photo{border-radius:20px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.4);border:4px solid rgba(246,243,238,.15)}.hero-photo svg{display:block;width:100%;height:360px}
+.search{position:relative;z-index:2;margin-top:-52px}
+.search .box{background:var(--surface);border-radius:16px;box-shadow:var(--shadow);padding:20px;display:grid;grid-template-columns:repeat(4,1fr) auto;gap:14px;align-items:end;border:1px solid var(--line)}
+label{display:block;font-size:.8rem;color:var(--muted);margin-bottom:4px;font-weight:500}
+select,input,textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 12px}
+section{padding:76px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+.head h2{font-size:clamp(1.7rem,3.4vw,2.4rem)}
+.head p{color:var(--muted);margin:8px 0 0;max-width:50ch}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{font:inherit;cursor:pointer;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.tab[aria-pressed="true"]{background:var(--navy);color:var(--on-navy);border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card svg{display:block;width:100%;height:220px}.card img{display:block;width:100%;height:220px;object-fit:cover}.hero-photo img{display:block;width:100%;height:360px;object-fit:cover}
+.tag{position:absolute;top:12px;left:12px;background:var(--navy);color:var(--on-navy);font-size:.78rem;font-weight:700;padding:4px 10px;border-radius:6px}
+.pic{position:relative}
+.body{padding:18px 20px 20px}
+.price{font-family:'Fraunces',serif;font-size:1.45rem;color:var(--brass-ink)}
+.body h3{font-size:1.15rem;margin:4px 0}
+.loc{color:var(--muted);font-size:.92rem;margin:0 0 14px}
+.facts{display:flex;gap:16px;border-top:1px solid var(--line);padding-top:12px;font-size:.9rem;color:var(--muted)}
+.facts b{color:var(--ink)}
+.stats{background:var(--navy);color:var(--on-navy)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stats b{font-family:'Fraunces',serif;font-size:2.4rem;color:var(--brass);display:block}
+.stats span{color:#b9c8d6;font-size:.95rem}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.why div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px}
+.why h3{font-size:1.2rem;margin-bottom:8px}.why p{margin:0;color:var(--muted)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:var(--shadow);display:grid;gap:14px}
+.ok{display:none;background:var(--navy);color:var(--on-navy);padding:12px 14px;border-radius:10px}
+footer{background:var(--navy);color:#b9c8d6;padding:34px 0;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.wa{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:40;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.3);transition:transform .15s}
+.wa:hover{transform:scale(1.08)}
+@media (max-width:900px){
+  .nav nav{display:none}
+  .hero .wrap,.contact .wrap{grid-template-columns:1fr}
+  .hero-photo svg,.hero-photo img{height:240px}
+  .search .box{grid-template-columns:1fr 1fr}
+  .grid,.why{grid-template-columns:1fr}
+  .stats .wrap{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1a1405" stroke-width="2.4"><path d="M3 11l9-7 9 7v9H3z"/></svg></i>Harbourline Estates</a>
+    <nav><a href="#properties">Properties</a><a href="#why">Why us</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="#contact">Book a viewing</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Find the home your family will grow into.</h1>
+      <p>Verified listings across Karachi’s best neighbourhoods, with clear pricing, honest advice and a team that stays with you until the keys are in your hand.</p>
+      <a class="btn" href="#properties">Browse properties</a>
+      <a class="btn ghost" href="#contact" style="margin-left:8px">Talk to an agent</a>
+    </div>
+    <div class="hero-photo" id="heroimg"></div><svg class="hero-art" viewBox="0 0 440 340" aria-hidden="true">
+      <rect x="0" y="290" width="440" height="50" fill="#0a1520" opacity=".5"/>
+      <rect x="30" y="120" width="90" height="180" fill="#2a4f6e"/>
+      <rect x="130" y="60" width="110" height="240" fill="#e9e3d6"/>
+      <rect x="250" y="150" width="80" height="150" fill="#355f82"/>
+      <rect x="340" y="100" width="70" height="200" fill="#b8893b"/>
+      <g fill="#12283a" opacity=".55">
+        <rect x="145" y="80" width="18" height="22"/><rect x="175" y="80" width="18" height="22"/><rect x="205" y="80" width="18" height="22"/>
+        <rect x="145" y="120" width="18" height="22"/><rect x="175" y="120" width="18" height="22"/><rect x="205" y="120" width="18" height="22"/>
+        <rect x="145" y="160" width="18" height="22"/><rect x="175" y="160" width="18" height="22"/><rect x="205" y="160" width="18" height="22"/>
+        <rect x="145" y="200" width="18" height="22"/><rect x="175" y="200" width="18" height="22"/><rect x="205" y="200" width="18" height="22"/>
+      </g>
+      <g fill="#f6e3b0" opacity=".85">
+        <rect x="45" y="140" width="14" height="18"/><rect x="70" y="140" width="14" height="18"/><rect x="45" y="180" width="14" height="18"/><rect x="95" y="180" width="14" height="18"/>
+        <rect x="265" y="170" width="14" height="18"/><rect x="295" y="210" width="14" height="18"/>
+        <rect x="355" y="120" width="14" height="18"/><rect x="380" y="160" width="14" height="18"/>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<div class="search"><div class="wrap"><div class="box">
+  <div><label for="s-area">Area</label><select id="s-area"><option>Any area</option><option>DHA</option><option>Clifton</option><option>Bahria Town</option><option>Gulshan-e-Iqbal</option></select></div>
+  <div><label for="s-type">Property type</label><select id="s-type"><option>Any type</option><option>House</option><option>Apartment</option><option>Plot</option></select></div>
+  <div><label for="s-beds">Bedrooms</label><select id="s-beds"><option>Any</option><option>2+</option><option>3+</option><option>4+</option></select></div>
+  <div><label for="s-budget">Budget</label><select id="s-budget"><option>Any budget</option><option>Under PKR 3 Crore</option><option>PKR 3 to 6 Crore</option><option>Above PKR 6 Crore</option></select></div>
+  <a class="btn" href="#properties">Search</a>
+</div></div></div>
+
+<section id="properties">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>Featured properties</h2><p>A hand-picked selection of homes that are ready to view this week.</p></div>
+      <div class="tabs" role="group" aria-label="Filter properties">
+        <button class="tab" data-f="all" aria-pressed="true">All</button>
+        <button class="tab" data-f="House" aria-pressed="false">Houses</button>
+        <button class="tab" data-f="Apartment" aria-pressed="false">Apartments</button>
+        <button class="tab" data-f="Plot" aria-pressed="false">Plots</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<div class="stats"><div class="wrap" style="padding-top:44px;padding-bottom:44px">
+  <div><b>350+</b><span>Homes sold</span></div>
+  <div><b>12 yrs</b><span>In Karachi real estate</span></div>
+  <div><b>98%</b><span>Clients who recommend us</span></div>
+  <div><b>24 hrs</b><span>Average reply time</span></div>
+</div></div>
+
+<section id="why">
+  <div class="wrap">
+    <div class="head"><div><h2>Why clients choose Harbourline</h2><p>Buying property is a big decision. We keep every step simple and transparent.</p></div></div>
+    <div class="why">
+      <div><h3>Verified listings</h3><p>Every property is checked for ownership papers and site condition before we list it.</p></div>
+      <div><h3>Honest pricing</h3><p>We share recent sale prices in the area so you know what a fair offer looks like.</p></div>
+      <div><h3>Support after the sale</h3><p>Transfer, utilities and handover paperwork are handled by our team with you.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact" style="padding-top:0">
+  <div class="wrap">
+    <div>
+      <h2 style="font-size:clamp(1.7rem,3.4vw,2.4rem)">Book a free viewing</h2>
+      <p style="color:var(--muted);max-width:44ch">Tell us what you are looking for and an agent will reply within a day. Prefer to chat? Tap the green WhatsApp button.</p>
+      <p style="margin-top:22px"><b>Office</b><br>Suite 4, Khayaban-e-Shahbaz, DHA Phase 6, Karachi<br><br><b>Phone</b><br>+92 300 0000000<br><br><b>Hours</b><br>Monday to Saturday, 10 am to 7 pm</p>
+    </div>
+    <div class="panel">
+      <div><label for="c-name">Full name</label><input id="c-name" placeholder="Your name"></div>
+      <div><label for="c-phone">Phone number</label><input id="c-phone" placeholder="+92 3XX XXXXXXX"></div>
+      <div><label for="c-msg">What are you looking for?</label><textarea id="c-msg" rows="3" placeholder="e.g. 3 bedroom apartment in Clifton"></textarea></div>
+      <button class="btn" id="send" type="button">Request a callback</button>
+      <div class="ok" id="ok" role="status">Thank you. An agent will call you within 24 hours.</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Harbourline Estates. Sample website.</span><span>Houses, apartments and plots across Karachi</span></div></footer>
+
+<a class="wa" href="https://wa.me/920000000000?text=Hello%2C%20I%20am%20interested%20in%20a%20property" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <svg width="32" height="32" viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.5A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.2 15l-.3-.18-3.1.88.9-3-.2-.32A8.1 8.1 0 0 1 12.04 3.8zM8.6 7.5c-.2 0-.5.07-.75.35-.25.27-.97.95-.97 2.3s1 2.7 1.13 2.88c.14.18 1.9 3.05 4.7 4.15 2.3.9 2.77.72 3.27.67.5-.05 1.6-.65 1.83-1.28.22-.63.22-1.17.15-1.28-.07-.12-.25-.18-.52-.32-.27-.13-1.6-.8-1.85-.88-.25-.1-.43-.13-.6.13-.18.27-.7.88-.85 1.06-.16.18-.32.2-.6.07-.27-.14-1.15-.42-2.2-1.35-.8-.72-1.35-1.6-1.5-1.87-.16-.27 0-.42.12-.55.12-.12.27-.32.4-.48.14-.16.18-.27.27-.45.1-.18.05-.34-.02-.48-.07-.13-.6-1.46-.83-2-.2-.5-.43-.43-.6-.44z"/></svg>
+</a>
+
+<script>
+const homes=[
+ {t:"House",n:"Modern Villa with Garden",a:"DHA Phase 6, Karachi",p:"PKR 8.9 Crore",b:5,ba:5,s:"500 sq yd",tag:"For sale",c:["#2a4f6e","#e9e3d6"]},
+ {t:"Apartment",n:"Sea-View Apartment",a:"Clifton Block 4, Karachi",p:"PKR 4.2 Crore",b:3,ba:3,s:"2,150 sq ft",tag:"New",c:["#355f82","#d9c9a3"]},
+ {t:"House",n:"Family Home near Park",a:"Bahria Town, Karachi",p:"PKR 2.8 Crore",b:4,ba:3,s:"250 sq yd",tag:"For sale",c:["#5b7a63","#efe8d8"]},
+ {t:"Apartment",n:"Compact City Flat",a:"Gulshan-e-Iqbal, Karachi",p:"PKR 1.35 Crore",b:2,ba:2,s:"1,050 sq ft",tag:"Great value",c:["#8a6420","#f1e7cf"]},
+ {t:"Plot",n:"Corner Residential Plot",a:"Bahria Town, Karachi",p:"PKR 1.1 Crore",b:0,ba:0,s:"240 sq yd",tag:"Ready to build",c:["#6c8a5a","#cfe0b8"]},
+ {t:"Apartment",n:"Penthouse with Terrace",a:"DHA Phase 8, Karachi",p:"PKR 6.5 Crore",b:4,ba:4,s:"3,200 sq ft",tag:"Featured",c:["#1c3d57","#e6d3a3"]}
+];
+function art(h){
+  const [a,b]=h.c;
+  let body="";
+  if(h.t==="House") body=`<rect x="70" y="95" width="180" height="85" fill="${b}"/><polygon points="55,95 160,45 265,95" fill="${a}"/><rect x="145" y="130" width="30" height="50" fill="${a}"/><rect x="90" y="115" width="30" height="25" fill="${a}" opacity=".6"/><rect x="200" y="115" width="30" height="25" fill="${a}" opacity=".6"/>`;
+  else if(h.t==="Apartment") body=`<rect x="105" y="30" width="110" height="150" fill="${b}"/>`+[0,1,2,3].map(r=>[0,1,2].map(c=>`<rect x="${120+c*30}" y="${44+r*34}" width="16" height="20" fill="${a}" opacity=".7"/>`).join("")).join("")+`<rect x="60" y="100" width="40" height="80" fill="${a}" opacity=".7"/><rect x="220" y="80" width="40" height="100" fill="${a}" opacity=".7"/>`;
+  else body=`<polygon points="40,180 120,110 280,110 300,180" fill="${b}"/><path d="M120 110 L280 110" stroke="${a}" stroke-width="3" stroke-dasharray="8 6"/><circle cx="220" cy="85" r="18" fill="${a}" opacity=".7"/><rect x="216" y="95" width="8" height="20" fill="${a}"/>`;
+  return `<svg viewBox="0 0 320 190" role="img" aria-label="${h.n}"><defs><linearGradient id="g${h.n.length}${h.p.length}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe0ee"/><stop offset="1" stop-color="#f6efe0"/></linearGradient></defs><rect width="320" height="190" fill="url(#g${h.n.length}${h.p.length})"/><circle cx="268" cy="38" r="16" fill="#f0c66b" opacity=".9"/>${body}<rect y="178" width="320" height="12" fill="#6f8a64" opacity=".5"/></svg>`;
+}
+/* ===== LOCAL IMAGES =====
+   Put your photos in a folder called "images" next to this file and name them:
+   hero.jpg       -> top banner
+   property1.jpg  -> Modern Villa with Garden
+   property2.jpg  -> Sea-View Apartment
+   property3.jpg  -> Family Home near Park
+   property4.jpg  -> Compact City Flat
+   property5.jpg  -> Corner Residential Plot
+   property6.jpg  -> Penthouse with Terrace
+   .jpg, .jpeg, .png and .webp all work. Missing photos show an illustration. */
+const EXTS=["jpg","jpeg","png","webp"];
+homes.forEach((h,i)=>{h.img="images/property"+(i+1)});
+function pic(h){
+  return `<img src="${h.img}.${EXTS[0]}" alt="${h.n}" loading="lazy" data-e="0" data-i="${homes.indexOf(h)}">`;
+}
+function fallbacks(){
+  grid.querySelectorAll("img").forEach(im=>im.addEventListener("error",()=>{
+    const h=homes[im.dataset.i],e=+im.dataset.e+1;
+    if(e<EXTS.length){im.dataset.e=e;im.src=h.img+"."+EXTS[e]}else{im.outerHTML=scene(h)}
+  }));
+}
+let _u=0;
+const palm=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})"><path d="M0 0 Q4 -30 0 -62" stroke="#6b4b2a" stroke-width="5" fill="none"/><g fill="#3f7a45"><ellipse cx="-17" cy="-62" rx="19" ry="6" transform="rotate(-25 -17 -62)"/><ellipse cx="17" cy="-62" rx="19" ry="6" transform="rotate(25 17 -62)"/><ellipse cx="0" cy="-72" rx="17" ry="6" transform="rotate(-90 0 -72)"/><ellipse cx="-11" cy="-56" rx="17" ry="5" transform="rotate(38 -11 -56)"/><ellipse cx="11" cy="-56" rx="17" ry="5" transform="rotate(-38 11 -56)"/></g></g>`;
+const bush=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#3b7342"/><circle cx="${x+r*.8}" cy="${y+3}" r="${r*.8}" fill="#4d8f52"/>`;
+function scene(h){
+  const u="s"+(++_u),[a,b]=h.c,dusk=h.big||h.tag==="New"||h.tag==="Featured";
+  const sk=dusk?["#f2a671","#f7d9a8","#d6e4ee"]:["#78b0dc","#bcd9ee","#f3ecdc"];
+  const stop=(o,c)=>`<stop offset="${o}" stop-color="${c}"/>`;
+  let s=`<svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${h.n}"><defs><linearGradient id="${u}k" x1="0" y1="0" x2="0" y2="1">${stop(0,sk[0])}${stop(.6,sk[1])}${stop(1,sk[2])}</linearGradient><linearGradient id="${u}g" x1="0" y1="0" x2="1" y2="1">${stop(0,"#cdeaf8")}${stop(1,"#3f78a3")}</linearGradient><linearGradient id="${u}l" x1="0" y1="0" x2="0" y2="1">${stop(0,"#93b872")}${stop(1,"#5c874a")}</linearGradient></defs>`;
+  s+=`<rect width="400" height="260" fill="url(#${u}k)"/><circle cx="320" cy="60" r="22" fill="#fff6d6" opacity=".9"/><ellipse cx="90" cy="48" rx="46" ry="11" fill="#fff" opacity=".7"/><ellipse cx="126" cy="40" rx="30" ry="9" fill="#fff" opacity=".7"/>`;
+  s+=`<g fill="#7d97ab" opacity=".45"><rect x="0" y="150" width="30" height="60"/><rect x="34" y="132" width="24" height="78"/><rect x="62" y="160" width="36" height="50"/><rect x="300" y="140" width="28" height="70"/><rect x="332" y="158" width="40" height="52"/><rect x="376" y="126" width="24" height="84"/></g>`;
+  s+=h.t==="Plot"?`<rect y="200" width="400" height="60" fill="#d2c295"/>`:`<rect y="200" width="400" height="60" fill="url(#${u}l)"/>`;
+  if(h.t==="House"){
+    s+=`<polygon points="172,200 228,200 290,260 110,260" fill="#d4ccbb"/>`;
+    s+=`<rect x="70" y="142" width="260" height="60" fill="${b}"/><rect x="70" y="142" width="70" height="60" fill="#8c7a60"/><rect x="120" y="94" width="170" height="50" fill="${b}"/>`;
+    s+=`<rect x="110" y="86" width="190" height="9" fill="#2b3640"/><rect x="60" y="134" width="280" height="9" fill="#2b3640"/>`;
+    s+=`<rect x="134" y="102" width="142" height="34" fill="url(#${u}g)"/><rect x="150" y="152" width="54" height="50" fill="url(#${u}g)"/><rect x="214" y="158" width="30" height="44" fill="${a}"/><rect x="256" y="152" width="62" height="50" fill="#f6d98a"/>`;
+    s+=`<g stroke="#fff" stroke-width="2" opacity=".7"><path d="M181 102v34M228 102v34M177 152v50M287 152v50"/></g>`;
+    s+=palm(38,206,1.1)+palm(368,206,1)+bush(96,204,12)+bush(330,204,11)+bush(252,205,9);
+  } else if(h.t==="Apartment"){
+    s+=`<rect x="64" y="96" width="58" height="106" fill="${a}" opacity=".85"/><rect x="280" y="74" width="62" height="128" fill="${a}" opacity=".85"/>`;
+    s+=`<rect x="128" y="26" width="146" height="176" fill="${b}"/><rect x="128" y="26" width="146" height="176" fill="url(#${u}g)" opacity=".35"/>`;
+    for(let r=0;r<7;r++){for(let c=0;c<4;c++){s+=`<rect x="${138+c*34}" y="${36+r*23}" width="22" height="14" fill="${(r*3+c)%5===0?"#f6d98a":"url(#"+u+"g)"}"/>`}s+=`<rect x="124" y="${52+r*23}" width="154" height="3" fill="${a}" opacity=".8"/>`}
+    for(let r=0;r<5;r++){s+=`<rect x="72" y="${106+r*19}" width="12" height="9" fill="#cdeaf8" opacity=".8"/><rect x="98" y="${106+r*19}" width="12" height="9" fill="#f6d98a" opacity=".8"/>`}
+    s+=`<rect x="170" y="184" width="62" height="18" fill="#2b3640"/><rect x="184" y="188" width="34" height="14" fill="#f6d98a"/>`;
+    s+=palm(40,206,1)+palm(366,206,1.1)+bush(120,205,10)+bush(272,205,10);
+  } else {
+    s+=`<rect x="24" y="192" width="352" height="16" fill="#e4d8b8"/><g fill="#bda97a"><rect x="24" y="186" width="10" height="24"/><rect x="120" y="186" width="10" height="24"/><rect x="270" y="186" width="10" height="24"/><rect x="366" y="186" width="10" height="24"/></g>`;
+    s+=`<rect x="196" y="150" width="5" height="46" fill="#6b4b2a"/><rect x="158" y="128" width="86" height="40" rx="4" fill="#fff" stroke="#12283a" stroke-width="3"/><text x="201" y="152" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-weight="700" font-size="15" fill="#12283a">FOR SALE</text>`;
+    s+=`<polygon points="150,260 250,260 215,214 185,214" fill="#c2b387"/>`+palm(60,200,1.1)+palm(340,200,1)+bush(300,206,10);
+  }
+  return s+`</svg>`;
+}
+const grid=document.getElementById("grid");
+function render(f){
+  grid.innerHTML=homes.filter(h=>f==="all"||h.t===f).map(h=>`
+  <article class="card"><div class="pic">${pic(h)}<span class="tag">${h.tag}</span></div>
+  <div class="body"><div class="price">${h.p}</div><h3>${h.n}</h3><p class="loc">${h.a}</p>
+  <div class="facts">${h.b?`<span><b>${h.b}</b> beds</span><span><b>${h.ba}</b> baths</span>`:`<span><b>Plot</b></span>`}<span><b>${h.s}</b></span></div></div></article>`).join("");
+  fallbacks();
+}
+render("all");
+(function(){
+  const box=document.getElementById("heroimg");
+  let e=0;
+  const im=new Image();
+  im.alt="Luxury home";
+  im.onload=()=>{box.innerHTML="";box.appendChild(im)};
+  im.onerror=()=>{
+    e++;
+    if(e<EXTS.length){im.src="images/hero."+EXTS[e]}
+    else{box.innerHTML=scene({t:"House",n:"Modern villa at sunset",c:["#2a4f6e","#ece6d8"],big:1})}
+  };
+  im.src="images/hero."+EXTS[0];
+})();
+document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-pressed",x===t));
+  render(t.dataset.f);
+}));
+document.getElementById("send").addEventListener("click",()=>{document.getElementById("ok").style.display="block"});
+</script>
+</body>
+</html>
